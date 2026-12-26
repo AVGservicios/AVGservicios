@@ -2,6 +2,10 @@
 
 Soluciones INFORMÁTICAS, de HOSTING y más con 20 años de experiencia. Somos una empresa 100% española con proyección internacional, especializada en ofrecer servicios informáticos y tecnológicos en internet. Entre nuestro gran abanico de soluciones destaca el hosting de alta calidad, un área en la que acumulamos una trayectoria que comenzó allá por 2007 y que nos ha permitido evolucionar hasta lo que somos ahora.
 
+Nuestros servicios de hospedaje web le proporcionan la seguridad, velocidad y fiabilidad que cualquier proyecto en internet necesita para triunfar. No importa el tamaño de su iniciativa: diseñamos una solución a su medida para acompañarle en cada paso.
+
+Permítanos compartir con usted su futuro en la red. Trabajamos con el mismo entusiasmo del primer día, combinando nuestra experiencia con la tecnología más avanzada para que su estancia en internet sea sencilla, segura y 100% satisfactoria.
+
 <!--
 **AVGservicios/AVGservicios** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
 
