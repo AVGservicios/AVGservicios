@@ -1,6 +1,6 @@
 # Quienes somos
 
-Somos una empresa 100% española que trabaja a nivel mundial, proporcionando múltiples servicios informáticos en internet. Entre nuestro gran abanico de servicios, destaca el de ofrecer HOSTING de alta calidad, donde nuestros más de 15 años en el sector nos avalan. Además contamos con servicios integrales de Diseño y Desarrollo, para todo tipo de necesidades, y una serie de Servicios EXTRA para la creación de contenidos y publicación de libros que completan nuestra oferta de manera incalculable.
+Soluciones INFORMÁTICAS, de HOSTING y más con 20 años de experiencia. Somos una empresa 100% española con proyección internacional, especializada en ofrecer servicios informáticos y tecnológicos en internet. Entre nuestro gran abanico de soluciones destaca el hosting de alta calidad, un área en la que acumulamos una trayectoria que comenzó allá por 2007 y que nos ha permitido evolucionar hasta lo que somos ahora.
 
 <!--
 **AVGservicios/AVGservicios** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
